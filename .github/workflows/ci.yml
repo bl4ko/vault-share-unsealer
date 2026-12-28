@@ -90,7 +90,6 @@ jobs:
     uses: bl4ko/shared-actions/.github/workflows/release.yml@5686806a019ec8267db6b390edb46c0992f2f29f # main
     with:
       environment: main
-      environment: main
       runs-on: vault-share-unsealer-runner
     secrets:
       APP_ID: ${{ secrets.APP_ID }}
