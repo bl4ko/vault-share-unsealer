@@ -10,6 +10,6 @@ permissions:
   contents: read
 jobs:
   scan:
-    uses: bl4ko/shared-actions/.github/workflows/gitleaks.yml@989cf8d2361c3d4d943055c6f2f1bf5c493c287a # main
+    uses: bl4ko/shared-actions/.github/workflows/gitleaks.yml@5686806a019ec8267db6b390edb46c0992f2f29f # main
     with:
       runs-on: vault-share-unsealer-runner
