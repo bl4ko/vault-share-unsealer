@@ -87,7 +87,7 @@ jobs:
     name: Release
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: [check, musl, integration]
-    uses: bl4ko/shared-actions/.github/workflows/release.yml@5686806a019ec8267db6b390edb46c0992f2f29f # main
+    uses: bl4ko/shared-actions/.github/workflows/release.yml@714845560fd157bc50e96d7bc7138c45dfeeff74 # main
     with:
       environment: main
       runs-on: vault-share-unsealer-runner
